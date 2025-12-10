@@ -1,0 +1,177 @@
+/* General Reset and Setup */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: 'Arial', 'Tahoma', sans-serif; 
+    background-image: url(../images/bg.jpg);
+    background-size: cover ;
+    direction: ltr;
+    text-align: left; 
+    overflow: hidden; 
+}
+.binary-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 1) 70%), 
+                url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100"><text x="0" y="10" font-family="monospace" font-size="10" fill="#0D47A1">01011001</text><text x="0" y="25" font-family="monospace" font-size="10" fill="#0D47A1">10100101</text><text x="0" y="40" font-family="monospace" font-size="10" fill="#0D47A1">00111000</text><text x="0" y="55" font-family="monospace" font-size="10" fill="#0D47A1">11001101</text></svg>');
+    background-color: #0A0A2A; 
+    opacity: 0.5; 
+    z-index: 0;
+}
+.testimonial-card {
+    position: relative;
+    z-index: 1; 
+    width: 90%;
+    max-width: 800px;
+    padding: 30px 50px; 
+    background: rgba(16, 17, 43, 0.7); 
+    border-radius: 20px;
+    border: 1px solid rgba(75, 76, 110, 0.5); 
+    box-shadow: 
+        0 0 30px rgba(50, 60, 150, 0.8), 
+        inset 0 0 50px rgba(255, 255, 255, 0.05); 
+    color: #fff;
+    text-align: left; 
+    backdrop-filter: blur(5px); 
+    -webkit-backdrop-filter: blur(5px);
+    
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.testimonial-card:hover {
+    transform: translateY(-5px) scale(1.01); 
+    box-shadow: 
+        0 5px 40px rgba(70, 80, 180, 1), 
+        inset 0 0 60px rgba(255, 255, 255, 0.1); 
+}
+.profile-header {
+    display: flex;
+    justify-content: center;
+    margin-top: -80px; 
+    margin-bottom: 20px;
+}
+.profile-pic {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #141a3f; 
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.3), 0 0 40px #6A5ACD; 
+}
+/* Name and Title */
+.name-title {
+    font-size: 1.8em;
+    font-weight: bold;
+    color: #92e0ff; 
+    margin: 0 0 30px 0;
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+    text-align: center;
+}
+.title {
+    font-size: 0.8em;
+    color: #fff;
+    margin-inline-end: 10px; 
+    padding-inline-end: 5px; 
+}
+
+/* Testimonial Quote */
+.quote {
+    font-size: 1.1em;
+    line-height: 1.6;
+    color: #f0f0f0;
+    margin-bottom: 30px;
+    text-align: justify; 
+    position: relative;
+    padding: 0 10px;
+}
+.quote p {
+    margin-bottom: 1em;
+    text-align: left;
+}
+.quote p strong,
+.quote ul strong {
+    color: #92e0ff;
+    font-weight: bold;
+    text-shadow: 0 0 3px rgba(146, 224, 255, 0.7); 
+}
+.quote ul {
+    list-style: none; 
+    padding: 0;
+    margin-top: 20px;
+    text-align: left;
+}
+
+.quote li {
+    padding: 8px 0;
+    font-size: 1em;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    position: relative;
+    padding-left: 30px;
+}
+.quote li::before {
+    content: '→'; 
+    color: #FFD700; 
+    font-size: 1.1em;
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+}
+.quote::before {
+    content: '“';
+    position: absolute;
+    top: -10px;
+    left: 0; 
+    right: auto;
+    font-size: 5em;
+    color: rgba(255, 255, 255, 0.1); 
+    font-family: serif;
+    line-height: 0.5;
+}
+.quote::after {
+    content: '”';
+    position: absolute;
+    bottom: -10px;
+    right: 0; 
+    left: auto;
+    font-size: 5em;
+    color: rgba(255, 255, 255, 0.1);
+    font-family: serif;
+    line-height: 0.5;
+}
+.rating {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+    padding-top: 10px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1); 
+}
+.star {
+    font-size: 1.5em;
+    color: #FFD700; 
+    text-shadow: 0 0 5px rgba(255, 215, 0, 0.5); 
+}
+.design-signature {
+    position: absolute; 
+    bottom: 20px; 
+    font-size: 0.8em;
+    color: rgba(255, 255, 255, 0.2); 
+    text-align: center;
+    width: 100%;
+    pointer-events: none;
+}
+/* Media Query for smaller screens */
+@media (max-width: 600px) {
+    .testimonial-card {
+        padding: 20px;
+        margin-top: 100px; 
+    }
+}
